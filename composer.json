@@ -11,8 +11,8 @@
     ],
     "require": {
         "astrotomic/laravel-translatable": "^11.16",
-        "moox/core": "5.3.1",
-        "moox/support": "5.3.1"
+        "moox/core": "5.3.2",
+        "moox/support": "5.3.2"
     },
     "autoload": {
         "psr-4": {
